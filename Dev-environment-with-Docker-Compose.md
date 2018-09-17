@@ -10,7 +10,7 @@ git clone https://github.com/palicode/nucleotid-back
 ```
 
 ## 3. Define secrets
-Development secrets, such as usernames, passwords, etc. must be defined in `info/`. Permissions must be set to `600` for all files in 'info/' once they contain sensitive information. Docker automatically passes the values of the environment variables to the services.
+Development secrets, such as usernames, passwords, etc. must be defined in `info/`. Permissions must be set to `600` for all files in `info/` once they contain sensitive information. Docker automatically passes the values of the environment variables to the services.
 
 ## 4. Run services
 Run Docker compose automatically:
