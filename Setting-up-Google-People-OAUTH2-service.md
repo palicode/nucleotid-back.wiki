@@ -7,7 +7,7 @@ Log in to Google and access this link: [Google dev console - Register APP to Peo
 
 ## 2. Create Credentials
 
-1. Log in to Google APIs & Services
+1. Log in to [Google APIs & Services](https://console.developers.google.com/apis/dashboard).
 2. Select the project registered in step 1.
 3. Open the "Credentials" section. 
 4. Set the following config:
