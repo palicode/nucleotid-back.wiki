@@ -21,5 +21,5 @@ Data: User data
 origin: http://nucleotid-dev.com:3000/login/google
 redirect: http://nucleotid-dev.com:3000/login/google/return
 ```
-6. Enable Google+ People API in API Console.
+6. Enable Google+ People API in [Google API library](https://console.developers.google.com/apis/library/plus.googleapis.com).
 7. Get `Client ID` and `Client secret` keys, copy them in `info/node-env`.
