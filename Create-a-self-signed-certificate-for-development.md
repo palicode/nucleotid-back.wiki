@@ -28,7 +28,7 @@ Set file permissions to `600`.
 Move `nucleotid-dev-open.key` and `nucleotid-dev.crt` to `info/`. Then set `https` options in `src/server`:
 ```JavaScript
 const ssl_options = {
-  key: fs.readFileSync('info/nucleotid-dev.key'),
+  key: fs.readFileSync('info/nucleotid-dev-open.key'),
   cert: fs.readFileSync('info/nucleotid-dev.crt')
 };
 var server = https.createServer(ssl_options,https_app);
